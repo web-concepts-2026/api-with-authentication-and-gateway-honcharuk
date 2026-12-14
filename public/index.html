@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalog — API Gateway</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="container">
+    <section id="login-section" class="card login-card">
+        <h1>Sign In</h1>
+        <form id="login-form">
+            <label>
+                Login
+                <input type="text" id="login-input" required placeholder="admin">
+            </label>
+            <label>
+                Password
+                <input type="password" id="password-input" required placeholder="12345">
+            </label>
+            <p id="login-error" class="error hidden"></p>
+            <button type="submit">Log in</button>
+        </form>
+    </section>
+
+    <section id="app-section" class="hidden">
+        <header class="topbar">
+            <h1>Product Catalog</h1>
+            <div class="user-controls">
+                <span>User: <strong id="user-name"></strong></span>
+                <button id="logout-btn" type="button" class="secondary">Log out</button>
+            </div>
+        </header>
+
+        <form id="search-form" class="search-bar">
+            <input type="text" id="search-input" placeholder="Search products...">
+            <button type="submit">Search</button>
+        </form>
+
+        <p id="status-message" class="status hidden"></p>
+
+        <div id="items-grid" class="grid"></div>
+
+        <div class="pagination">
+            <button id="prev-btn" type="button">Previous</button>
+            <span id="page-info">Page 1 of 1</span>
+            <button id="next-btn" type="button">Next</button>
+        </div>
+    </section>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>
